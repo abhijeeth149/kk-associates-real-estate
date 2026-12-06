@@ -1,11 +1,11 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { 
-  ArrowRight, 
-  Building2, 
-  LandPlot, 
-  Users, 
-  Compass, 
+import {
+  ArrowRight,
+  Building2,
+  LandPlot,
+  Users,
+  Compass,
   FileText,
   Sparkles,
   Car
@@ -41,14 +41,14 @@ export const HomePage: React.FC = () => {
 
   return (
     <div className="space-y-16 sm:space-y-24">
-      
+
       {/* 1. HERO SECTION */}
       <section className="relative min-h-[480px] sm:min-h-[520px] lg:min-h-[560px] flex items-center justify-center bg-[#0B1315] text-white overflow-hidden pt-12 pb-16 sm:pt-16 sm:pb-18 lg:pt-20 lg:pb-20">
         {/* Automatic Background Slideshow with curated 4-image showcase and brighter subtle overlay */}
         <HeroBackgroundSlideshow />
 
         <div className="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 text-center space-y-6">
-          
+
           {/* Trust Badge */}
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 text-white text-xs sm:text-sm font-semibold animate-fadeIn shadow-sm">
             <span className="w-2 h-2 rounded-full bg-[#C7A76C] animate-pulse" />
@@ -65,7 +65,7 @@ export const HomePage: React.FC = () => {
 
           {/* Supporting Text */}
           <p className="max-w-2xl mx-auto text-sm sm:text-lg text-gray-100 leading-relaxed font-normal drop-shadow-[0_1px_8px_rgba(0,0,0,0.8)]">
-            Explore premium residential plots, apartments, villas, and resale properties with KK Associates. Your trusted real estate partner in Hyderabad.
+            Explore premium apartments, villas, and resale properties with KK Associates. Your trusted real estate partner in Hyderabad.
           </p>
 
           {/* CTA Buttons */}
@@ -162,7 +162,7 @@ export const HomePage: React.FC = () => {
                 className="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/40 to-transparent" />
-              
+
               <div className="absolute bottom-3 left-3 right-3 text-white">
                 <span className="text-[10px] font-bold text-[#DFCA98] uppercase tracking-wider block">
                   {loc.count}
@@ -182,7 +182,7 @@ export const HomePage: React.FC = () => {
       {/* 6. RESALE PROPERTIES SHOWCASE */}
       <section className="bg-[#172522] text-white py-16 sm:py-20 relative overflow-hidden">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-          
+
           <div className="flex flex-col lg:flex-row items-start lg:items-end justify-between gap-6 mb-12 text-left">
             <div>
               <span className="text-xs font-bold uppercase tracking-wider text-[#C7A76C] bg-white/10 px-3 py-1 rounded-full">
@@ -192,7 +192,7 @@ export const HomePage: React.FC = () => {
                 Verified Resale Properties
               </h2>
               <p className="text-sm text-gray-300 mt-2 max-w-xl leading-relaxed">
-                Explore verified resale apartments, gated community flats, and residential plots with clear link documents and transparent owner negotiations.
+                Explore verified resale apartments, gated community flats, and villas with clear link documents and transparent owner negotiations.
               </p>
             </div>
 
@@ -236,7 +236,7 @@ export const HomePage: React.FC = () => {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 sm:gap-8 text-left">
-          
+
           <div className="p-6 rounded-2xl bg-white border border-gray-100 shadow-sm hover:shadow-md transition-all space-y-3">
             <div className="w-12 h-12 rounded-2xl bg-[#E8F5F2] text-[#075E54] flex items-center justify-center">
               <Users className="w-6 h-6" />
@@ -303,7 +303,7 @@ export const HomePage: React.FC = () => {
       {/* 8. HOW IT WORKS */}
       <section className="bg-white py-16 border-y border-gray-200/60">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          
+
           <div className="text-center max-w-2xl mx-auto mb-12">
             <span className="text-xs font-bold uppercase tracking-wider text-[#0D8B78] bg-[#E8F5F2] px-3 py-1 rounded-full">
               Simple 4-Step Process

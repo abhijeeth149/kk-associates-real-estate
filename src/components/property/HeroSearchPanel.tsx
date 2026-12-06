@@ -42,17 +42,16 @@ export const HeroSearchPanel: React.FC = () => {
 
   return (
     <div className="w-full max-w-4xl mx-auto bg-white/95 backdrop-blur-xl rounded-3xl p-4 sm:p-6 shadow-2xl border border-white/60 relative z-20 -mt-10 sm:-mt-16">
-      
+
       {/* Top Tabs: Buy / Resale / Sell */}
       <div className="flex items-center gap-2 mb-4 pb-3 border-b border-gray-100">
         <button
           type="button"
           onClick={() => setPurpose('buy')}
-          className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5 ${
-            purpose === 'buy'
+          className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5 ${purpose === 'buy'
               ? 'bg-[#075E54] text-white shadow-md'
               : 'text-gray-600 hover:text-[#075E54] hover:bg-gray-100'
-          }`}
+            }`}
         >
           <span>Buy Plots & Flats</span>
         </button>
@@ -60,11 +59,10 @@ export const HeroSearchPanel: React.FC = () => {
         <button
           type="button"
           onClick={() => setPurpose('resale')}
-          className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5 ${
-            purpose === 'resale'
+          className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5 ${purpose === 'resale'
               ? 'bg-[#075E54] text-white shadow-md'
               : 'text-gray-600 hover:text-[#075E54] hover:bg-gray-100'
-          }`}
+            }`}
         >
           <span>Resale Properties</span>
         </button>
@@ -72,11 +70,10 @@ export const HeroSearchPanel: React.FC = () => {
         <button
           type="button"
           onClick={() => setPurpose('sell')}
-          className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5 ${
-            purpose === 'sell'
+          className={`px-4 py-2 rounded-xl text-xs sm:text-sm font-bold transition-all flex items-center gap-1.5 ${purpose === 'sell'
               ? 'bg-[#C7A76C] text-[#172522] shadow-md'
               : 'text-gray-600 hover:text-[#075E54] hover:bg-gray-100'
-          }`}
+            }`}
         >
           <span>Sell Your Property</span>
         </button>
@@ -102,7 +99,7 @@ export const HeroSearchPanel: React.FC = () => {
         </div>
       ) : (
         <form onSubmit={handleSearch} className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
-          
+
           {/* 1. Location */}
           <div className="relative">
             <label className="block text-[11px] font-bold uppercase tracking-wider text-gray-500 mb-1">
@@ -136,8 +133,6 @@ export const HeroSearchPanel: React.FC = () => {
                 className="w-full pl-9 pr-7 py-2.5 text-xs sm:text-sm rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#0D8B78] bg-[#F8FAF8] cursor-pointer font-medium"
               >
                 <option value="">All Types (Plots / Flats)</option>
-                <option value="Residential Plot">Residential Plot (Clear Title)</option>
-                <option value="Open Plot">Open Plot</option>
                 <option value="Premium Flat">Premium Flat (2/3 BHK)</option>
                 <option value="Residential Apartment">Residential Apartment</option>
                 <option value="Resale Flat">Resale Flat</option>

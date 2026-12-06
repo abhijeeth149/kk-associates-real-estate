@@ -1,12 +1,12 @@
 import React, { useState } from 'react';
-import { 
-  MapPin, 
-  Phone, 
-  Mail, 
-  MessageCircle, 
-  Clock, 
-  Send, 
-  CheckCircle2 
+import {
+  MapPin,
+  Phone,
+  Mail,
+  MessageCircle,
+  Clock,
+  Send,
+  CheckCircle2
 } from 'lucide-react';
 import confetti from 'canvas-confetti';
 import { COMPANY_CONFIG } from '../config/company';
@@ -47,7 +47,7 @@ Message: ${formData.message || 'Please contact me regarding available properties
     setIsSubmitted(true);
     try {
       confetti({ particleCount: 60, spread: 60, origin: { y: 0.7 } });
-    } catch {}
+    } catch { }
     showToast('Message sent via WhatsApp! We will reply promptly.', 'success');
   };
 
@@ -61,13 +61,13 @@ Message: ${formData.message || 'Please contact me regarding available properties
     setIsSubmitted(true);
     try {
       confetti({ particleCount: 60, spread: 60, origin: { y: 0.7 } });
-    } catch {}
+    } catch { }
     showToast('Thank you! Your enquiry has been received.', 'success');
   };
 
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-16 space-y-12">
-      
+
       {/* Header */}
       <div className="text-center max-w-2xl mx-auto space-y-3">
         <span className="text-xs font-bold uppercase tracking-wider text-[#0D8B78] bg-[#E8F5F2] px-3.5 py-1 rounded-full">
@@ -83,7 +83,7 @@ Message: ${formData.message || 'Please contact me regarding available properties
 
       {/* 4 Contact Cards */}
       <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
-        
+
         {/* Card 1: WhatsApp */}
         <div className="bg-white rounded-2xl p-6 border border-gray-100 shadow-sm hover:shadow-md transition-all space-y-3 flex flex-col justify-between">
           <div className="space-y-2">
@@ -156,7 +156,7 @@ Message: ${formData.message || 'Please contact me regarding available properties
 
       {/* Main Form & Office Details Layout */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
-        
+
         {/* Form Column (7 cols) */}
         <div className="lg:col-span-7 bg-white rounded-3xl p-6 sm:p-8 border border-gray-200 shadow-lg">
           <h2 className="text-xl font-bold font-display text-gray-900 mb-2">
@@ -236,8 +236,6 @@ Message: ${formData.message || 'Please contact me regarding available properties
                   onChange={(e) => setFormData({ ...formData, subject: e.target.value })}
                   className="w-full px-3.5 py-2.5 text-xs sm:text-sm rounded-xl border border-gray-200 focus:outline-none focus:ring-2 focus:ring-[#0D8B78] bg-[#F8FAF8] cursor-pointer"
                 >
-                  <option value="Residential Plot Enquiry">Residential Plot Enquiry (Clear Title)</option>
-                  <option value="Open Plot Inquiry">Open Plot Inquiry</option>
                   <option value="Flat / Apartment Purchase">Flat / Apartment Purchase</option>
                   <option value="Resale Property Enquiry">Resale Property Enquiry</option>
                   <option value="Sell My Plot / Flat">Sell My Plot / Flat</option>

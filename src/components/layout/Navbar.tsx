@@ -137,14 +137,14 @@ export const Navbar: React.FC = () => {
             : 'bg-white/95 backdrop-blur-sm py-3.5 border-b border-gray-100'
         }`}
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center justify-between gap-3 lg:gap-5 xl:gap-8">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-4 xl:px-5 2xl:px-8">
+          <div className="flex items-center justify-between gap-2 lg:gap-2.5 xl:gap-3">
             
             {/* Logo */}
-            <BrandLogo size="md" className="flex-shrink-0 mr-1 lg:mr-2" />
+            <BrandLogo size="md" className="flex-shrink-0" />
 
             {/* Desktop Navigation Links & Mega Menu Triggers */}
-            <nav className="hidden lg:flex items-center gap-0.5 xl:gap-1.5 flex-shrink">
+            <nav className="hidden lg:flex lg:flex-wrap xl:flex-nowrap items-center justify-center gap-0.5 xl:gap-0.5 2xl:gap-1">
               
               {/* 1. BUY */}
               <div 
@@ -156,7 +156,7 @@ export const Navbar: React.FC = () => {
                   type="button"
                   onClick={() => handleToggle('buy')}
                   aria-expanded={activeMegaMenu === 'buy'}
-                  className={`px-3 py-2 text-sm font-bold rounded-lg transition-all duration-200 flex items-center gap-1 ${
+                  className={`px-1.5 2xl:px-3 py-1.5 xl:py-2 text-xs xl:text-[13px] 2xl:text-sm font-bold whitespace-nowrap rounded-lg transition-all duration-200 flex items-center gap-1 ${
                     activeMegaMenu === 'buy' || location.pathname === '/buy'
                       ? 'text-[#075E54] bg-[#E8F5F2]'
                       : 'text-gray-700 hover:text-[#075E54] hover:bg-gray-50'
@@ -180,7 +180,7 @@ export const Navbar: React.FC = () => {
                   type="button"
                   onClick={() => handleToggle('resale')}
                   aria-expanded={activeMegaMenu === 'resale'}
-                  className={`px-3 py-2 text-sm font-bold rounded-lg transition-all duration-200 flex items-center gap-1 ${
+                  className={`px-1.5 2xl:px-3 py-1.5 xl:py-2 text-xs xl:text-[13px] 2xl:text-sm font-bold whitespace-nowrap rounded-lg transition-all duration-200 flex items-center gap-1 ${
                     activeMegaMenu === 'resale' || location.pathname === '/resale'
                       ? 'text-[#075E54] bg-[#E8F5F2]'
                       : 'text-gray-700 hover:text-[#075E54] hover:bg-gray-50'
@@ -204,15 +204,15 @@ export const Navbar: React.FC = () => {
                   type="button"
                   onClick={() => handleToggle('launches')}
                   aria-expanded={activeMegaMenu === 'launches'}
-                  className={`px-3 py-2 text-sm font-bold rounded-lg transition-all duration-200 flex items-center gap-1 ${
+                  className={`px-1.5 2xl:px-3 py-1.5 xl:py-2 text-xs xl:text-[13px] 2xl:text-sm font-bold whitespace-nowrap rounded-lg transition-all duration-200 flex items-center gap-1 ${
                     activeMegaMenu === 'launches' || location.pathname.startsWith('/projects')
                       ? 'text-[#075E54] bg-[#E8F5F2]'
                       : 'text-gray-700 hover:text-[#075E54] hover:bg-gray-50'
                   }`}
                 >
                   <span>New Launches</span>
-                  <span className="w-1.5 h-1.5 rounded-full bg-[#C7A76C]" />
-                  <ChevronDown className={`w-3.5 h-3.5 transition-transform duration-200 ${activeMegaMenu === 'launches' ? 'rotate-180 text-[#075E54]' : 'text-gray-400'}`} />
+                  <span className="w-1.5 h-1.5 rounded-full bg-[#C7A76C] flex-shrink-0" />
+                  <ChevronDown className={`w-3.5 h-3.5 flex-shrink-0 transition-transform duration-200 ${activeMegaMenu === 'launches' ? 'rotate-180 text-[#075E54]' : 'text-gray-400'}`} />
                 </button>
                 {activeMegaMenu === 'launches' && (
                   <NewLaunchesMegaMenu onClose={() => setActiveMegaMenu(null)} />
@@ -229,14 +229,14 @@ export const Navbar: React.FC = () => {
                   type="button"
                   onClick={() => handleToggle('services')}
                   aria-expanded={activeMegaMenu === 'services'}
-                  className={`px-3 py-2 text-sm font-bold rounded-lg transition-all duration-200 flex items-center gap-1 ${
+                  className={`px-1.5 2xl:px-3 py-1.5 xl:py-2 text-xs xl:text-[13px] 2xl:text-sm font-bold whitespace-nowrap rounded-lg transition-all duration-200 flex items-center gap-1 ${
                     activeMegaMenu === 'services' || location.pathname === '/services'
                       ? 'text-[#075E54] bg-[#E8F5F2]'
                       : 'text-gray-700 hover:text-[#075E54] hover:bg-gray-50'
                   }`}
                 >
                   <span>Our Services</span>
-                  <ChevronDown className={`w-3.5 h-3.5 transition-transform duration-200 ${activeMegaMenu === 'services' ? 'rotate-180 text-[#075E54]' : 'text-gray-400'}`} />
+                  <ChevronDown className={`w-3.5 h-3.5 flex-shrink-0 transition-transform duration-200 ${activeMegaMenu === 'services' ? 'rotate-180 text-[#075E54]' : 'text-gray-400'}`} />
                 </button>
                 {activeMegaMenu === 'services' && (
                   <ServicesMegaMenu onClose={() => setActiveMegaMenu(null)} />
@@ -253,14 +253,14 @@ export const Navbar: React.FC = () => {
                   type="button"
                   onClick={() => handleToggle('projects')}
                   aria-expanded={activeMegaMenu === 'projects'}
-                  className={`px-3 py-2 text-sm font-bold rounded-lg transition-all duration-200 flex items-center gap-1 ${
+                  className={`px-1.5 2xl:px-3 py-1.5 xl:py-2 text-xs xl:text-[13px] 2xl:text-sm font-bold whitespace-nowrap rounded-lg transition-all duration-200 flex items-center gap-1 ${
                     activeMegaMenu === 'projects'
                       ? 'text-[#075E54] bg-[#E8F5F2]'
                       : 'text-gray-700 hover:text-[#075E54] hover:bg-gray-50'
                   }`}
                 >
                   <span>Projects / Areas</span>
-                  <ChevronDown className={`w-3.5 h-3.5 transition-transform duration-200 ${activeMegaMenu === 'projects' ? 'rotate-180 text-[#075E54]' : 'text-gray-400'}`} />
+                  <ChevronDown className={`w-3.5 h-3.5 flex-shrink-0 transition-transform duration-200 ${activeMegaMenu === 'projects' ? 'rotate-180 text-[#075E54]' : 'text-gray-400'}`} />
                 </button>
                 {activeMegaMenu === 'projects' && (
                   <ProjectsMegaMenu onClose={() => setActiveMegaMenu(null)} />
@@ -271,7 +271,7 @@ export const Navbar: React.FC = () => {
               <NavLink
                 to="/properties"
                 className={({ isActive }) => `
-                  px-3 py-2 text-sm font-bold rounded-lg transition-all duration-200
+                  px-1.5 2xl:px-3 py-1.5 xl:py-2 text-xs xl:text-[13px] 2xl:text-sm font-bold whitespace-nowrap rounded-lg transition-all duration-200
                   ${isActive ? 'text-[#075E54] bg-[#E8F5F2]' : 'text-gray-700 hover:text-[#075E54] hover:bg-gray-50'}
                 `}
               >
@@ -282,7 +282,7 @@ export const Navbar: React.FC = () => {
               <NavLink
                 to="/about"
                 className={({ isActive }) => `
-                  px-3 py-2 text-sm font-bold rounded-lg transition-all duration-200
+                  px-1.5 2xl:px-3 py-1.5 xl:py-2 text-xs xl:text-[13px] 2xl:text-sm font-bold whitespace-nowrap rounded-lg transition-all duration-200
                   ${isActive ? 'text-[#075E54] bg-[#E8F5F2]' : 'text-gray-700 hover:text-[#075E54] hover:bg-gray-50'}
                 `}
               >
@@ -293,7 +293,7 @@ export const Navbar: React.FC = () => {
               <NavLink
                 to="/blogs"
                 className={({ isActive }) => `
-                  px-3 py-2 text-sm font-bold rounded-lg transition-all duration-200
+                  px-1.5 2xl:px-3 py-1.5 xl:py-2 text-xs xl:text-[13px] 2xl:text-sm font-bold whitespace-nowrap rounded-lg transition-all duration-200
                   ${isActive ? 'text-[#075E54] bg-[#E8F5F2]' : 'text-gray-700 hover:text-[#075E54] hover:bg-gray-50'}
                 `}
               >
@@ -303,13 +303,13 @@ export const Navbar: React.FC = () => {
             </nav>
 
             {/* Right Side Actions */}
-            <div className="flex items-center gap-2 xl:gap-3">
+            <div className="flex items-center gap-1.5 xl:gap-2 flex-shrink-0">
               
               {/* Favorites shortcut */}
               <Link
                 to="/properties?favorites=true"
                 aria-label={`View saved properties (${favorites.length})`}
-                className="hidden sm:flex relative p-2.5 text-gray-600 hover:text-[#075E54] hover:bg-gray-100 rounded-xl transition-colors"
+                className="hidden sm:flex relative p-1.5 xl:p-2 text-gray-600 hover:text-[#075E54] hover:bg-gray-100 rounded-xl transition-colors"
                 title="Saved Properties"
               >
                 <Heart className={`w-5 h-5 ${favorites.length > 0 ? 'fill-rose-500 text-rose-500' : ''}`} />
@@ -323,25 +323,26 @@ export const Navbar: React.FC = () => {
               {/* Post / Sell Property Button */}
               <Link
                 to="/sell"
-                className="hidden sm:inline-flex items-center gap-1.5 px-3.5 py-2 text-xs md:text-sm font-bold text-[#075E54] border border-[#075E54]/30 hover:bg-[#E8F5F2] rounded-xl transition-colors shadow-xs"
+                className="hidden sm:inline-flex items-center gap-1 px-2.5 xl:px-3 py-1.5 xl:py-2 text-xs font-bold whitespace-nowrap text-[#075E54] border border-[#075E54]/30 hover:bg-[#E8F5F2] rounded-xl transition-colors shadow-xs"
               >
-                <PlusCircle className="w-4 h-4 text-[#0D8B78]" />
+                <PlusCircle className="w-3.5 h-3.5 xl:w-4 xl:h-4 text-[#0D8B78] flex-shrink-0" />
                 <span>Sell Property</span>
               </Link>
 
               {/* WhatsApp Quick Chat */}
-              <div className="hidden md:block">
+              <div className="hidden md:block flex-shrink-0">
                 <WhatsAppButton
                   variant="primary"
                   size="sm"
                   label="WhatsApp"
+                  className="whitespace-nowrap !px-2.5 xl:!px-3 !py-1.5 xl:!py-2"
                 />
               </div>
 
               {/* Enquire Now CTA Button */}
               <button
                 onClick={() => openEnquiryModal()}
-                className="px-3.5 sm:px-4 py-2 text-xs md:text-sm font-bold bg-[#C7A76C] hover:bg-[#b09054] text-[#172522] rounded-xl shadow-sm hover:shadow transition-all duration-200 cursor-pointer"
+                className="px-2.5 xl:px-3.5 py-1.5 xl:py-2 text-xs font-bold whitespace-nowrap bg-[#C7A76C] hover:bg-[#b09054] text-[#172522] rounded-xl shadow-sm hover:shadow transition-all duration-200 cursor-pointer"
               >
                 Enquire Now
               </button>
@@ -360,14 +361,15 @@ export const Navbar: React.FC = () => {
           </div>
         </div>
 
-        {/* Mobile Navigation Drawer */}
-        <MobileNavDrawer
-          isOpen={mobileMenuOpen}
-          onClose={() => setMobileMenuOpen(false)}
-          onOpenEnquiry={openEnquiryModal}
-          favoritesCount={favorites.length}
-        />
       </header>
+
+      {/* Mobile Navigation Drawer */}
+      <MobileNavDrawer
+        isOpen={mobileMenuOpen}
+        onClose={() => setMobileMenuOpen(false)}
+        onOpenEnquiry={openEnquiryModal}
+        favoritesCount={favorites.length}
+      />
     </>
   );
 };
